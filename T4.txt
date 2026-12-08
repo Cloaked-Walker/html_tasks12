@@ -1,0 +1,3 @@
+Blog post with 10 photos: I'd go with <img> with srcset and sizes. Because only the size of the image changes not the image itself, so its an issue of bandwidth.
+
+Wide homepage banner:I'd go with <picture> with <source> and <img> because its not a bandwidth problem, its a framing problem to get a different crop of the image and why the other option wont work is because here cause the browser would pick file based on its own judgement.
